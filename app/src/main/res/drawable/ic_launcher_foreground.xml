@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Primo piano adaptive icon: traccia oscilloscopio (diagnosi del segnale).
+     Tenuta dentro la safe zone centrale (66dp) dell'area 108dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- arco "ripasso" (spaced repetition): mezzo cerchio con punta -->
+    <path
+        android:strokeColor="#2E86AB"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M32,66 A26,26 0 1 1 76,66" />
+    <path
+        android:fillColor="#2E86AB"
+        android:pathData="M76,66 l6,-11 -13,2 z" />
+    <!-- traccia del segnale -->
+    <path
+        android:strokeColor="#37E0C4"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M28,56 L44,56 L50,56 L55,34 L61,76 L67,48 L71,56 L80,56" />
+</vector>

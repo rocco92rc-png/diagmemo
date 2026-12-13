@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema di base: la UI vera è costruita con MaterialTheme di Compose,
+         qui serve solo un tema di Activity senza action bar. -->
+    <style name="Theme.DiagMemo" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

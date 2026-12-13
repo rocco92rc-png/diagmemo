@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- L'APK scaricato per l'aggiornamento viene salvato nella cache esterna
+         dell'app ed esposto all'installer tramite il FileProvider. -->
+    <external-cache-path name="aggiornamenti" path="aggiornamenti/" />
+    <cache-path name="aggiornamenti_interni" path="aggiornamenti/" />
+</paths>

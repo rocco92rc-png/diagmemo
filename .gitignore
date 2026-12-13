@@ -1,0 +1,21 @@
+# Build
+*.iml
+.gradle/
+/local.properties
+/.idea
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Log/temp
+*.log
+build_log.txt
+
+# Keystore di firma: NON versionato (il repo è pubblico). La chiave privata
+# resta solo sul PC e, cifrata, come GitHub secret per la CI.
+*.keystore
+app/diagmemo.keystore
+keystore.properties

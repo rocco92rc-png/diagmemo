@@ -1,0 +1,16 @@
+# Normalizza i fine-riga in modo deterministico (indipendente dal PC)
+* text=auto
+
+# Lo script gradlew DEVE restare LF: su CI Linux con CRLF non parte
+gradlew text eol=lf
+*.sh text eol=lf
+
+# Script Windows con CRLF
+*.bat text eol=crlf
+
+# File binari: nessuna conversione
+*.keystore binary
+*.jar binary
+*.png binary
+*.webp binary
+*.apk binary
