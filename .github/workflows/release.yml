@@ -17,13 +17,13 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Setup JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      # L'Android SDK è già preinstallato sui runner ubuntu-latest
+      # (ANDROID_HOME/ANDROID_SDK_ROOT sono già impostati): nessun setup serve.
 
       - name: Ripristina il keystore di firma dal secret
         env:
